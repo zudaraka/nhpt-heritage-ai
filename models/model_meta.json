@@ -1,0 +1,19 @@
+{
+  "model": "efficientnet_b0",
+  "classes": [
+    "Baroque architecture",
+    "Georgian architecture",
+    "Gothic architecture",
+    "Palladian architecture",
+    "Romanesque architecture",
+    "Tudor Revival architecture"
+  ],
+  "img_size": 224,
+  "top1_test_accuracy": 0.8123,
+  "inference_ms": 8.1,
+  "train/val/test": [
+    1586,
+    340,
+    341
+  ]
+}
