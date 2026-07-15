@@ -1,0 +1,7 @@
+.venv/
+data/
+*.zip
+models/*.pt
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
